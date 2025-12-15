@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Этапы разработки печатной платы</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="rules.html">Правила проектирования</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="workflow.html">Этапы разработки</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resources.html">Полезные ресурсы</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-4">
+        <div class="container">
+            <h1 class="mb-4">Основные этапы разработки печатной платы</h1>
+
+            <ol class="list-group list-group-numbered mb-4">
+                <li class="list-group-item" h5>Формулировка требований и выбор элементной базы</h5>
+                    <p class="mb-1">Определите электрические параметры, интерфейсы, габариты, условия эксплуатации.</p>
+                    <p class="mb-0">Подберите компоненты с учётом наличия у поставщиков и рекомендуемых обвязок из даташитов.</p>
+                </li>
+                <li class="list-group-item" h5>Разработка принципиальной схемы</h5>
+                    <p class="mb-1">Создайте схему в выбранной САПР (KiCad, Altium Designer).</p>
+                    <p class="mb-0">Проверьте все подключения, полярность и значения элементов, выполните электрическую проверку.</p>
+                </li>
+                <li class="list-group-item" h5>Создание посадочных мест и библиотеки</h5>
+                    
+                    <p class="mb-1">Убедитесь, что каждому символу схемы соответствует корректное посадочное место.</p>
+                    <p class="mb-0">Проверьте размеры по даташитам и стандартам, учитывайте допуски на производство и монтаж.</p>
+                </li>
+                <li class="list-group-item" h5>Размещение компонентов на плате </h5>
+                    
+                    <p class="mb-1">Разместите компоненты с учётом логики схемы, тепловых и механических требований.</p>
+                    <p class="mb-0">Сразу планируйте место под разъёмы, крепёжные отверстия и элементы интерфейса.</p>
+                </li>
+                <li class="list-group-item" h5>Трассировка проводников </h5>
+                    
+                    <p class="mb-1">Разводите линии питания, затем критичные сигналы (тактовые, дифференциальные пары, высокоскоростные шины).</p>
+                    <p class="mb-0">Соблюдайте правила из раздела «Правила проектирования» и требования производителя платы.</p>
+                </li>
+                <li class="list-group-item" h5>Проверка проекта </h5>
+                    
+                    <p class="mb-1">Запустите автоматические проверки правил проектирования и внимательно изучите отчёты.</p>
+                    <p class="mb-0">Сделайте ручную проверку топологии, расстояний, надписей, полярности компонентов.</p>
+                </li>
+                <li class="list-group-item" h5>Подготовка файлов для производства</h5>
+                    
+                    <p class="mb-1">Экспортируйте Gerber-файлы, файлы сверловки, позиционирования компонентов.</p>
+                    <p class="mb-0">Проверьте Gerber-файлы в независимом просмотрщике перед отправкой на фабрику.</p>
+                </li>
+                <li class="list-group-item" h5>Монтаж и тестирование</h5>
+                    
+                    <p class="mb-1">После изготовления плат выполните монтаж компонентов (ручной или автоматизированный).</p>
+                    <p class="mb-0">Разработайте тест-план: проверка питания, базовый функционал, тестирование интерфейсов и нагрузок.</p>
+                </li>
+            </ol>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light py-3 mt-4">
+        <div class="container text-center small">
+            © 2025. Сайт о печатных платах.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+
+

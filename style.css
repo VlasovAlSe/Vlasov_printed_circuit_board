@@ -1,0 +1,22 @@
+/* Общие небольшие доработки поверх Bootstrap */
+body {
+    background-color: #f4f4f4;
+}
+
+main > .container {
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+}
+
+.carousel-img {
+    max-height: 420px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
